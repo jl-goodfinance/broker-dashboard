@@ -2,11 +2,11 @@
 window.DASH_DATA = {
   "_readme": "真實資料來源。全欄位由 update.py 自動更新（TWSE/TPEX/FinMind 官方API；開戶數來自證交所「投資人開戶人數變動統計表」月報 xlsx，次月首個營業日上架）。改完跑 python3 update.py 產生 data.js。",
   "meta": {
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "asLabel": "財報 2026Q3・市佔 2026/10（手續費口徑）",
     "finPeriod": "2026Q3"
   },
-  "totalAccounts": 1482.7,
+  "totalAccounts": 1486.4,
   "accounts": [
     {
       "y": 2019,
@@ -38,15 +38,15 @@ window.DASH_DATA = {
     },
     {
       "y": 2026,
-      "v": 1482.7,
-      "p": 10
+      "v": 1486.4,
+      "p": 11
     }
   ],
   "market": {
     "turnoverYear": 101.08,
     "turnoverPrev": 99.81,
-    "turnoverMonth": 20.31,
-    "turnoverMonthLabel": "2026/11 本月累計",
+    "turnoverMonth": 1.04,
+    "turnoverMonthLabel": "2026/12 本月累計",
     "turnoverSeries": [
       {
         "ym": "2024-01",
@@ -212,15 +212,20 @@ window.DASH_DATA = {
         "ym": "2026-10",
         "v": 18.49,
         "d": 19
+      },
+      {
+        "ym": "2026-11",
+        "v": 20.31,
+        "d": 21
       }
     ],
-    "taiex": 41119.55,
-    "taiexChg": 1811.47,
-    "taiexDate": "2026-11-30",
-    "taiexYearPct": 42.0,
-    "turnoverTTM": 221.1,
-    "turnoverTTMPrev": 91.2,
-    "turnoverTTMLabel": "2025/10–2026/10",
+    "taiex": 41540.04,
+    "taiexChg": 420.49,
+    "taiexDate": "2026-12-01",
+    "taiexYearPct": 43.4,
+    "turnoverTTM": 230.5,
+    "turnoverTTMPrev": 95.0,
+    "turnoverTTMLabel": "2025/11–2026/11",
     "feeTotal": 220.6,
     "shareYM": "2026/10",
     "taiexSeries": [
@@ -1318,12 +1323,17 @@ window.DASH_DATA = {
         "d": "11-30",
         "c": 41119.55,
         "v": 10444
+      },
+      {
+        "d": "12-01",
+        "c": 41540.04,
+        "v": 10428
       }
     ],
-    "turnoverYTD": 208.4,
-    "turnoverYTDPrev": 90.4,
-    "turnoverYTDLabel": "2026/01–11",
-    "turnoverMonthDays": 21,
+    "turnoverYTD": 209.4,
+    "turnoverYTDPrev": 101.1,
+    "turnoverYTDLabel": "2026/01–12",
+    "turnoverMonthDays": 1,
     "revYM": "2026/10",
     "revTotal": 4475.3,
     "revFirms": 38,
@@ -1659,6 +1669,10 @@ window.DASH_DATA = {
     {
       "ym": "2026-10",
       "v": 1482.7
+    },
+    {
+      "ym": "2026-11",
+      "v": 1486.4
     }
   ],
   "savings": {
