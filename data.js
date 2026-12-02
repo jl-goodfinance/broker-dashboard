@@ -45,7 +45,7 @@ window.DASH_DATA = {
   "market": {
     "turnoverYear": 101.08,
     "turnoverPrev": 99.81,
-    "turnoverMonth": 2.06,
+    "turnoverMonth": 2.07,
     "turnoverMonthLabel": "2026/12 本月累計",
     "turnoverSeries": [
       {
@@ -1332,7 +1332,7 @@ window.DASH_DATA = {
       {
         "d": "12-02",
         "c": 41252.01,
-        "v": 10199
+        "v": 10225
       }
     ],
     "turnoverYTD": 210.5,
