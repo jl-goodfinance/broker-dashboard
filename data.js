@@ -2,7 +2,7 @@
 window.DASH_DATA = {
   "_readme": "真實資料來源。全欄位由 update.py 自動更新（TWSE/TPEX/FinMind 官方API；開戶數來自證交所「投資人開戶人數變動統計表」月報 xlsx，次月首個營業日上架）。改完跑 python3 update.py 產生 data.js。",
   "meta": {
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "asLabel": "財報 2026Q3・市佔 2026/10（手續費口徑）",
     "finPeriod": "2026Q3"
   },
@@ -45,7 +45,7 @@ window.DASH_DATA = {
   "market": {
     "turnoverYear": 101.08,
     "turnoverPrev": 99.81,
-    "turnoverMonth": 1.04,
+    "turnoverMonth": 2.06,
     "turnoverMonthLabel": "2026/12 本月累計",
     "turnoverSeries": [
       {
@@ -219,10 +219,10 @@ window.DASH_DATA = {
         "d": 21
       }
     ],
-    "taiex": 41540.04,
-    "taiexChg": 420.49,
-    "taiexDate": "2026-12-01",
-    "taiexYearPct": 43.4,
+    "taiex": 41252.01,
+    "taiexChg": -288.03,
+    "taiexDate": "2026-12-02",
+    "taiexYearPct": 42.4,
     "turnoverTTM": 230.5,
     "turnoverTTMPrev": 95.0,
     "turnoverTTMLabel": "2025/11–2026/11",
@@ -1328,12 +1328,17 @@ window.DASH_DATA = {
         "d": "12-01",
         "c": 41540.04,
         "v": 10428
+      },
+      {
+        "d": "12-02",
+        "c": 41252.01,
+        "v": 10199
       }
     ],
-    "turnoverYTD": 209.4,
+    "turnoverYTD": 210.5,
     "turnoverYTDPrev": 101.1,
     "turnoverYTDLabel": "2026/01–12",
-    "turnoverMonthDays": 1,
+    "turnoverMonthDays": 2,
     "revYM": "2026/10",
     "revTotal": 4475.3,
     "revFirms": 38,
