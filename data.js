@@ -2,7 +2,7 @@
 window.DASH_DATA = {
   "_readme": "真實資料來源。全欄位由 update.py 自動更新（TWSE/TPEX/FinMind 官方API；開戶數來自證交所「投資人開戶人數變動統計表」月報 xlsx，次月首個營業日上架）。改完跑 python3 update.py 產生 data.js。",
   "meta": {
-    "updated": "2026-12-06",
+    "updated": "2026-12-07",
     "asLabel": "財報 2026Q3・市佔 2026/10（手續費口徑）",
     "finPeriod": "2026Q3"
   },
@@ -45,7 +45,7 @@ window.DASH_DATA = {
   "market": {
     "turnoverYear": 101.08,
     "turnoverPrev": 99.81,
-    "turnoverMonth": 3.73,
+    "turnoverMonth": 4.42,
     "turnoverMonthLabel": "2026/12 本月累計",
     "turnoverSeries": [
       {
@@ -219,10 +219,10 @@ window.DASH_DATA = {
         "d": 21
       }
     ],
-    "taiex": 40963.46,
-    "taiexChg": -1079.63,
-    "taiexDate": "2026-12-04",
-    "taiexYearPct": 41.4,
+    "taiex": 38886.28,
+    "taiexChg": -2077.18,
+    "taiexDate": "2026-12-07",
+    "taiexYearPct": 34.3,
     "turnoverTTM": 230.5,
     "turnoverTTMPrev": 95.0,
     "turnoverTTMLabel": "2025/11–2026/11",
@@ -1343,17 +1343,22 @@ window.DASH_DATA = {
         "d": "12-04",
         "c": 40963.46,
         "v": 8834
+      },
+      {
+        "d": "12-07",
+        "c": 38886.28,
+        "v": 6888
       }
     ],
-    "turnoverYTD": 212.1,
+    "turnoverYTD": 212.8,
     "turnoverYTDPrev": 101.1,
     "turnoverYTDLabel": "2026/01–12",
-    "turnoverMonthDays": 4,
+    "turnoverMonthDays": 5,
     "revYM": "2026/10",
     "revTotal": 4475.3,
     "revFirms": 38,
-    "volYM": "2026/10",
-    "volTotal": 35.04,
+    "volYM": "2026/11",
+    "volTotal": 38.05,
     "volFirms": 66,
     "revLabel": "2026/01–10"
   },
@@ -1380,11 +1385,11 @@ window.DASH_DATA = {
       "shareRev": 29.91,
       "rankRev": 1,
       "rankVol": 1,
-      "shareVol": 15.95,
-      "shareVolYtd": 16.28,
+      "shareVol": 16.04,
+      "shareVolYtd": 16.26,
       "revAmt": 1338.6,
       "feeAmt": 36.8,
-      "volAmt": 58979.1
+      "volAmt": 65172.7
     },
     {
       "name": "凱基證券",
@@ -1408,11 +1413,11 @@ window.DASH_DATA = {
       "shareRev": 13.48,
       "rankRev": 2,
       "rankVol": 2,
-      "shareVol": 9.87,
+      "shareVol": 10.7,
       "shareVolYtd": 10.71,
       "revAmt": 603.3,
       "feeAmt": 19.15,
-      "volAmt": 36494.7
+      "volAmt": 43462.8
     },
     {
       "name": "富邦證券",
@@ -1436,11 +1441,11 @@ window.DASH_DATA = {
       "shareRev": 9.86,
       "rankRev": 3,
       "rankVol": 3,
-      "shareVol": 6.8,
-      "shareVolYtd": 6.89,
+      "shareVol": 6.28,
+      "shareVolYtd": 6.83,
       "revAmt": 441.2,
       "feeAmt": 19.64,
-      "volAmt": 25136.9
+      "volAmt": 25505.7
     },
     {
       "name": "永豐金證券",
@@ -1464,11 +1469,11 @@ window.DASH_DATA = {
       "shareRev": 7.5,
       "rankRev": 4,
       "rankVol": 6,
-      "shareVol": 5.29,
-      "shareVolYtd": 4.99,
+      "shareVol": 4.85,
+      "shareVolYtd": 4.98,
       "revAmt": 335.4,
       "feeAmt": 16.29,
-      "volAmt": 19562.5
+      "volAmt": 19705.7
     },
     {
       "name": "國泰證券",
@@ -1491,12 +1496,12 @@ window.DASH_DATA = {
       "yRevPrev": 106.3,
       "shareRev": 4.59,
       "rankRev": 7,
-      "rankVol": 7,
-      "shareVol": 4.62,
-      "shareVolYtd": 4.63,
+      "rankVol": 8,
+      "shareVol": 4.19,
+      "shareVolYtd": 4.59,
       "revAmt": 205.4,
       "feeAmt": 14.37,
-      "volAmt": 17078.3
+      "volAmt": 17012.2
     },
     {
       "name": "群益金鼎證券",
@@ -1520,11 +1525,11 @@ window.DASH_DATA = {
       "shareRev": 6.34,
       "rankRev": 5,
       "rankVol": 11,
-      "shareVol": 3.44,
-      "shareVolYtd": 3.31,
+      "shareVol": 3.09,
+      "shareVolYtd": 3.29,
       "revAmt": 283.9,
       "feeAmt": 8.2,
-      "volAmt": 12725.4
+      "volAmt": 12570.0
     },
     {
       "name": "統一證券",
@@ -1548,11 +1553,11 @@ window.DASH_DATA = {
       "shareRev": 6.16,
       "rankRev": 6,
       "rankVol": 14,
-      "shareVol": 2.18,
-      "shareVolYtd": 2.33,
+      "shareVol": 1.94,
+      "shareVolYtd": 2.3,
       "revAmt": 275.7,
       "feeAmt": 7.04,
-      "volAmt": 8072.9
+      "volAmt": 7872.1
     },
     {
       "name": "華南永昌證券",
@@ -1576,11 +1581,11 @@ window.DASH_DATA = {
       "shareRev": 2.55,
       "rankRev": 10,
       "rankVol": 13,
-      "shareVol": 2.26,
-      "shareVolYtd": 2.32,
+      "shareVol": 2.0,
+      "shareVolYtd": 2.29,
       "revAmt": 114.1,
       "feeAmt": 6.78,
-      "volAmt": 8346.2
+      "volAmt": 8140.0
     },
     {
       "name": "兆豐證券",
@@ -1604,11 +1609,11 @@ window.DASH_DATA = {
       "shareRev": 2.66,
       "rankRev": 9,
       "rankVol": 15,
-      "shareVol": 2.04,
-      "shareVolYtd": 2.07,
+      "shareVol": 1.85,
+      "shareVolYtd": 2.05,
       "revAmt": 118.9,
       "feeAmt": 5.59,
-      "volAmt": 7534.4
+      "volAmt": 7524.4
     },
     {
       "name": "美好證券",
@@ -1636,12 +1641,12 @@ window.DASH_DATA = {
       "yRevPrev": 20.8,
       "shareRev": 0.77,
       "rankRev": 17,
-      "rankVol": 32,
-      "shareVol": 0.26,
-      "shareVolYtd": 0.27,
+      "rankVol": 34,
+      "shareVol": 0.2,
+      "shareVolYtd": 0.26,
       "revAmt": 34.5,
       "feeAmt": 0.93,
-      "volAmt": 943.3
+      "volAmt": 812.6
     }
   ],
   "accountsMonthly": [
