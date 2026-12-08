@@ -2,7 +2,7 @@
 window.DASH_DATA = {
   "_readme": "真實資料來源。全欄位由 update.py 自動更新（TWSE/TPEX/FinMind 官方API；開戶數來自證交所「投資人開戶人數變動統計表」月報 xlsx，次月首個營業日上架）。改完跑 python3 update.py 產生 data.js。",
   "meta": {
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "asLabel": "財報 2026Q3・市佔 2026/10（手續費口徑）",
     "finPeriod": "2026Q3"
   },
@@ -1347,7 +1347,7 @@ window.DASH_DATA = {
       {
         "d": "12-07",
         "c": 38886.28,
-        "v": 6888
+        "v": 6914
       }
     ],
     "turnoverYTD": 212.8,
