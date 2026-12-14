@@ -44,7 +44,7 @@
   "market": {
     "turnoverYear": 101.08,
     "turnoverPrev": 99.81,
-    "turnoverMonth": 6.85,
+    "turnoverMonth": 7.49,
     "turnoverMonthLabel": "2026/12 本月累計",
     "turnoverSeries": [
       {
@@ -218,10 +218,10 @@
         "d": 21
       }
     ],
-    "taiex": 36814.39,
-    "taiexChg": -2065.73,
-    "taiexDate": "2026-12-11",
-    "taiexYearPct": 27.1,
+    "taiex": 37028.17,
+    "taiexChg": 213.78,
+    "taiexDate": "2026-12-14",
+    "taiexYearPct": 27.8,
     "turnoverTTM": 230.5,
     "turnoverTTMPrev": 95.0,
     "turnoverTTMLabel": "2025/11–2026/11",
@@ -1367,12 +1367,17 @@
         "d": "12-11",
         "c": 36814.39,
         "v": 6197
+      },
+      {
+        "d": "12-14",
+        "c": 37028.17,
+        "v": 6391
       }
     ],
-    "turnoverYTD": 215.2,
+    "turnoverYTD": 215.9,
     "turnoverYTDPrev": 101.1,
     "turnoverYTDLabel": "2026/01–12",
-    "turnoverMonthDays": 9,
+    "turnoverMonthDays": 10,
     "revYM": "2026/11",
     "revTotal": 4704.0,
     "revFirms": 37,
