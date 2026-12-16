@@ -45,7 +45,7 @@ window.DASH_DATA = {
   "market": {
     "turnoverYear": 101.08,
     "turnoverPrev": 99.81,
-    "turnoverMonth": 8.11,
+    "turnoverMonth": 9.01,
     "turnoverMonthLabel": "2026/12 本月累計",
     "turnoverSeries": [
       {
@@ -174,6 +174,11 @@ window.DASH_DATA = {
         "d": 21
       },
       {
+        "ym": "2026-02",
+        "v": 9.79,
+        "d": 12
+      },
+      {
         "ym": "2026-03",
         "v": 17.97,
         "d": 22
@@ -219,13 +224,13 @@ window.DASH_DATA = {
         "d": 21
       }
     ],
-    "taiex": 36102.06,
-    "taiexChg": -926.11,
-    "taiexDate": "2026-12-15",
-    "taiexYearPct": 24.6,
-    "turnoverTTM": 230.5,
-    "turnoverTTMPrev": 95.0,
-    "turnoverTTMLabel": "2025/11–2026/11",
+    "taiex": 36866.52,
+    "taiexChg": 764.46,
+    "taiexDate": "2026-12-16",
+    "taiexYearPct": 27.3,
+    "turnoverTTM": 228.8,
+    "turnoverTTMPrev": 98.4,
+    "turnoverTTMLabel": "2025/12–2026/11",
     "feeTotal": 220.6,
     "shareYM": "2026/10",
     "taiexSeries": [
@@ -337,62 +342,62 @@ window.DASH_DATA = {
       {
         "d": "02-02",
         "c": 31624.03,
-        "v": 0
+        "v": 7714
       },
       {
         "d": "02-03",
         "c": 32195.36,
-        "v": 0
+        "v": 8216
       },
       {
         "d": "02-04",
         "c": 32289.81,
-        "v": 0
+        "v": 7046
       },
       {
         "d": "02-05",
         "c": 31801.27,
-        "v": 0
+        "v": 7152
       },
       {
         "d": "02-06",
         "c": 31782.92,
-        "v": 0
+        "v": 7003
       },
       {
         "d": "02-09",
         "c": 32404.62,
-        "v": 0
+        "v": 6540
       },
       {
         "d": "02-10",
         "c": 33072.97,
-        "v": 0
+        "v": 6785
       },
       {
         "d": "02-11",
         "c": 33605.71,
-        "v": 0
+        "v": 6993
       },
       {
         "d": "02-23",
         "c": 33773.26,
-        "v": 0
+        "v": 9500
       },
       {
         "d": "02-24",
         "c": 34700.82,
-        "v": 0
+        "v": 8618
       },
       {
         "d": "02-25",
         "c": 35413.07,
-        "v": 0
+        "v": 10206
       },
       {
         "d": "02-26",
         "c": 35414.49,
-        "v": 0
+        "v": 12078
       },
       {
         "d": "03-02",
@@ -1378,15 +1383,20 @@ window.DASH_DATA = {
         "d": "12-15",
         "c": 36102.06,
         "v": 6280
+      },
+      {
+        "d": "12-16",
+        "c": 36866.52,
+        "v": 8955
       }
     ],
-    "turnoverYTD": 216.5,
+    "turnoverYTD": 227.2,
     "turnoverYTDPrev": 101.1,
     "turnoverYTDLabel": "2026/01–12",
-    "turnoverMonthDays": 11,
+    "turnoverMonthDays": 12,
     "revYM": "2026/11",
-    "revTotal": 4542.7,
-    "revFirms": 31,
+    "revTotal": 4704.0,
+    "revFirms": 37,
     "volYM": "2026/11",
     "volTotal": 38.05,
     "volFirms": 66,
@@ -1412,7 +1422,7 @@ window.DASH_DATA = {
       "yRevYoY": 85.8,
       "rank": 1,
       "yRevPrev": 776.8,
-      "shareRev": 31.78,
+      "shareRev": 30.69,
       "rankRev": 1,
       "rankVol": 1,
       "shareVol": 16.04,
@@ -1440,7 +1450,7 @@ window.DASH_DATA = {
       "yRevYoY": 82.4,
       "rank": 3,
       "yRevPrev": 350.0,
-      "shareRev": 14.05,
+      "shareRev": 13.57,
       "rankRev": 2,
       "rankVol": 2,
       "shareVol": 10.7,
@@ -1468,7 +1478,7 @@ window.DASH_DATA = {
       "yRevYoY": 91.1,
       "rank": 2,
       "yRevPrev": 246.4,
-      "shareRev": 10.37,
+      "shareRev": 10.01,
       "rankRev": 3,
       "rankVol": 3,
       "shareVol": 6.28,
@@ -1496,7 +1506,7 @@ window.DASH_DATA = {
       "yRevYoY": 81.6,
       "rank": 4,
       "yRevPrev": 198.2,
-      "shareRev": 7.92,
+      "shareRev": 7.65,
       "rankRev": 4,
       "rankVol": 6,
       "shareVol": 4.85,
@@ -1524,7 +1534,7 @@ window.DASH_DATA = {
       "yRevYoY": 84.1,
       "rank": 5,
       "yRevPrev": 119.8,
-      "shareRev": 4.85,
+      "shareRev": 4.69,
       "rankRev": 7,
       "rankVol": 8,
       "shareVol": 4.19,
@@ -1552,7 +1562,7 @@ window.DASH_DATA = {
       "yRevYoY": 76.8,
       "rank": 8,
       "yRevPrev": 172.9,
-      "shareRev": 6.73,
+      "shareRev": 6.5,
       "rankRev": 5,
       "rankVol": 11,
       "shareVol": 3.09,
@@ -1580,7 +1590,7 @@ window.DASH_DATA = {
       "yRevYoY": 140.4,
       "rank": 10,
       "yRevPrev": 118.9,
-      "shareRev": 6.29,
+      "shareRev": 6.08,
       "rankRev": 6,
       "rankVol": 14,
       "shareVol": 1.94,
@@ -1608,7 +1618,7 @@ window.DASH_DATA = {
       "yRevYoY": 84.8,
       "rank": 11,
       "yRevPrev": 66.0,
-      "shareRev": 2.69,
+      "shareRev": 2.59,
       "rankRev": 9,
       "rankVol": 13,
       "shareVol": 2.0,
@@ -1636,7 +1646,7 @@ window.DASH_DATA = {
       "yRevYoY": 59.5,
       "rank": 15,
       "yRevPrev": 70.6,
-      "shareRev": 2.48,
+      "shareRev": 2.39,
       "rankRev": 10,
       "rankVol": 15,
       "shareVol": 1.85,
